@@ -1,5 +1,7 @@
 # gumroad-mcp-server
 
+[![CI](https://github.com/N-Graves/gumroad-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/gumroad-mcp-server/actions/workflows/ci.yml)
+
 A [Model Context Protocol](https://modelcontextprotocol.io) server for the **Gumroad v2 API**.
 
 **All 105 seller operations** — products, variants and price tiers, custom checkout fields, offer codes, sales, payouts, subscribers, storefront pages and media, upsells, UTM links, email broadcasts and workflows, licence keys, and webhooks.
